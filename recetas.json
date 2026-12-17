@@ -1,0 +1,74 @@
+{
+ "app": "barismo-catalogo",
+ "schema": 1,
+ "published_on": "2026-12-17",
+ "description": "Recetas nuevas y corregidas para Barismo. Solo lo que no viene en la app instalada.",
+ "license": "GPL-3.0",
+ "groups": {
+  "mexican": [
+   "EN01"
+  ],
+  "winter": [
+   "EN01"
+  ]
+ },
+ "scenes": {},
+ "recipes": [
+  {
+   "id": "EN01",
+   "name": "Café de olla en prensa francesa",
+   "category": "Cafés tradicionales y variantes regionales",
+   "method": "press",
+   "added_on": "2026-12-17",
+   "validation_status": "proposed_not_tested",
+   "ingredients": [
+    {
+     "name": "café molido",
+     "quantity": 30,
+     "unit": "g",
+     "recipe_ref": null
+    },
+    {
+     "name": "agua",
+     "quantity": 500,
+     "unit": "g",
+     "recipe_ref": null
+    },
+    {
+     "name": "piloncillo",
+     "quantity": 35,
+     "unit": "g",
+     "recipe_ref": null
+    },
+    {
+     "name": "canela en rama",
+     "quantity": 3,
+     "unit": "g",
+     "recipe_ref": null
+    }
+   ],
+   "preparation_parameters": "Prensa · media-gruesa · 4 min + reposo",
+   "instructions": "Calienta a fuego suave el agua con el piloncillo y la canela durante 5 min, hasta que el piloncillo se disuelva. Entibia la prensa con un poco de agua caliente y desecha esa agua. Agrega el café a la prensa. Apaga el fuego y vierte el agua de la olla, sin la canela. Espera 4 min. Rompe la costra con una cuchara. Espera 5 min más. Baja el émbolo despacio y sirve.",
+   "adjustment": "Ajusta el piloncillo y la canela, no la dosis de café. Si tu olla es de barro vidriado, usa una libre de plomo.",
+   "service_or_batch": "Jarra 600 ml",
+   "about": "La olla endulza y perfuma el agua; la prensa hace el café y lo cuela.",
+   "sources": [
+    {
+     "title": "Café de olla del catálogo, para las cantidades",
+     "url": "",
+     "used_for": "cantidades"
+    },
+    {
+     "title": "Rick Bayless, Mexican Spiced Coffee",
+     "url": "https://www.rickbayless.com/recipe/mexican-spiced-coffee/",
+     "used_for": "agua endulzada y especiada que se cuela a una prensa francesa; 5 min de reposo"
+    },
+    {
+     "title": "Prensa francesa con sedimentación prolongada del catálogo, para los tiempos",
+     "url": "",
+     "used_for": "4 min, romper la costra y reposar"
+    }
+   ]
+  }
+ ]
+}
